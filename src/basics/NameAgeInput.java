@@ -1,0 +1,24 @@
+package basics;
+
+import java.util.Scanner;
+public class NameAgeInput {
+    static void main(String[] args) {
+
+                Scanner sc = new Scanner(System.in);
+                System.out.print("Enter your age: ");
+                int age = sc.nextInt();
+
+                sc.nextLine();
+
+                System.out.print("Enter your name: ");
+                String name = sc.nextLine();
+
+
+
+                System.out.println("Your name is: " + name);
+                System.out.println("Your age is: " + age);
+
+                sc.close();
+            }
+
+}
