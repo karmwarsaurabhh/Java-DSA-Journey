@@ -20,20 +20,22 @@ All code lives in the `src` folder, organized by topic:
 
 | Package | What it covers | Files |
 |---|---|---|
-| `basics` | Input/output, variables, type casting, swapping | 9 |
-| `conditionals` | if-else, switch, ternary, real-world problems like electricity bill and discounts | 13 |
-| `loops` | for, while, do-while, nested loops, number problems (prime, factorial, factors) | 15 |
-| `patterns` | Star, alphabet and number pattern printing | 3 |
-| `arrays` | Traversal, rotation, reversal, greatest/second greatest, sorted checks | 17 |
-| `strings` | Anagram checks, character frequency counting | 3 |
+| `basics` | Input/output, variables, type casting, swapping, Heron's formula | 10 |
+| `conditionals` | if-else, switch, ternary, real-world problems like electricity bill and discounts | 14 |
+| `loops` | for, while, do-while, nested loops, number problems (prime, factorial, factors, strong number) | 19 |
+| `patterns` | Star, alphabet, number, mirrored, X and V patterns | 9 |
+| `arrays` | Traversal, rotation, reversal, greatest/second greatest, sorted checks, subarray counting | 19 |
+| `strings` | Reverse, palindrome, toggle, anagram, frequency, StringBuilder | 13 |
 | `searching` | Linear search, binary search | 2 |
-| `sorting` | Sorting basics | 1 |
-| `methods` | Methods and functions | 1 |
-| `oops` | Inheritance (single, multilevel, hierarchical), classes and objects | 6 |
-| `collections` | HashMap and the Collections API | 2 |
+| `sorting` | Bubble, insertion and selection sort | 3 |
+| `methods` | Methods, pass by value, varargs | 4 |
+| `oops` | Inheritance, overloading, overriding, abstraction, access modifiers, records | 22 |
+| `collections` | ArrayList, HashSet, HashMap, generics, wrapper classes | 10 |
 | `misc` | Practice and backup programs | 1 |
 
-**Total: 73 programs and counting.**
+| `matrix` | 2D arrays, transpose, rotate image, set matrix zeroes | 7 |
+
+**Total: 133 programs and counting.**
 
 ## Topics covered so far
 
@@ -41,11 +43,12 @@ All code lives in the `src` folder, organized by topic:
 - [x] Conditional statements and switch-case
 - [x] Loops and pattern printing
 - [x] Arrays — rotation, reversal, searching within arrays
-- [x] Strings — anagram, frequency count
+- [x] Strings — reverse, palindrome, toggle, anagram, frequency, StringBuilder
 - [x] Searching — linear and binary search
-- [x] Sorting basics
-- [x] OOP — classes, objects, inheritance
-- [x] Collections — HashMap basics
+- [x] Sorting — bubble, insertion, selection
+- [x] OOP — inheritance, overloading, overriding, abstraction, access modifiers, final, records
+- [x] 2D Arrays / Matrix — transpose, rotate, set zeroes, flipping image
+- [x] Collections — ArrayList, HashSet, HashMap, generics
 - [ ] Recursion
 - [ ] Linked List, Stack, Queue
 - [ ] Trees and Graphs
